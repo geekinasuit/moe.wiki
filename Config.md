@@ -18,7 +18,7 @@ A config file consists of three main sections. An example MOE configuration foll
   "#": "This is the MOE config file"    **COMMENT**
   "name": "myproject”,    **PROJECT NAME**
   "repositories": {    **REPOSITORY SECTION**
-    "internal”: {
+    "internal": {
       "type": "hg",
       "project_space": "internal",
       "url": "/path/to/repo/",
